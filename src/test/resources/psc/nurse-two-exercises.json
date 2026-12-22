@@ -1,0 +1,43 @@
+{
+  "sub": "f:00000000-0000-0000-0000-000000000001:ANS-TEST-2",
+  "SubjectNameID": "ANS-TEST-2",
+  "SubjectRefPro": {
+    "codeCivilite": "MME",
+    "exercices": [
+      {
+        "codeProfession": "60",
+        "codeCategorieProfessionnelle": "C",
+        "nomDexercice": "EXEMPLE",
+        "prenomDexercice": "CAMILLE",
+        "activities": [
+          {
+            "codeModeExercice": "S",
+            "codeSecteurDActivite": "SA01",
+            "raisonSocialeSite": "EHPAD FICTIF LES PINS",
+            "numeroSiretSite": "",
+            "numeroFinessSite": "990000065",
+            "numeroFinessetablissementJuridique": "990000060",
+            "identifiantTechniqueDeLaStructure": "F990000065"
+          }
+        ]
+      },
+      {
+        "codeProfession": "60",
+        "codeCategorieProfessionnelle": "C",
+        "nomDexercice": "EXEMPLE",
+        "prenomDexercice": "CAMILLE",
+        "activities": [
+          {
+            "codeModeExercice": "S",
+            "codeSecteurDActivite": "SA01",
+            "raisonSocialeSite": "CENTRE DE SOINS FICTIF",
+            "numeroSiretSite": "",
+            "numeroFinessSite": "990000076",
+            "numeroFinessetablissementJuridique": "990000070",
+            "identifiantTechniqueDeLaStructure": "F990000076"
+          }
+        ]
+      }
+    ]
+  }
+}

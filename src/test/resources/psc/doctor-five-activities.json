@@ -1,0 +1,62 @@
+{
+  "sub": "f:00000000-0000-0000-0000-000000000000:ANS-TEST-1",
+  "SubjectNameID": "ANS-TEST-1",
+  "SubjectRefPro": {
+    "codeCivilite": "M",
+    "exercices": [
+      {
+        "codeProfession": "10",
+        "codeCategorieProfessionnelle": "C",
+        "nomDexercice": "TESTEUR",
+        "prenomDexercice": "ALEX",
+        "activities": [
+          {
+            "codeModeExercice": "S",
+            "codeSecteurDActivite": "SA01",
+            "raisonSocialeSite": "CENTRE HOSPITALIER FICTIF",
+            "numeroSiretSite": "",
+            "numeroFinessSite": "990000011",
+            "numeroFinessetablissementJuridique": "990000010",
+            "identifiantTechniqueDeLaStructure": "F990000011"
+          },
+          {
+            "codeModeExercice": "S",
+            "codeSecteurDActivite": "SA01",
+            "raisonSocialeSite": "CLINIQUE FICTIVE DU LAC",
+            "numeroSiretSite": "",
+            "numeroFinessSite": "990000021",
+            "numeroFinessetablissementJuridique": "",
+            "identifiantTechniqueDeLaStructure": "F990000021"
+          },
+          {
+            "codeModeExercice": "S",
+            "codeSecteurDActivite": "SA01",
+            "raisonSocialeSite": "MAISON DE SANTE FICTIVE",
+            "numeroSiretSite": "",
+            "numeroFinessSite": "990000032",
+            "numeroFinessetablissementJuridique": "990000032",
+            "identifiantTechniqueDeLaStructure": "F990000032"
+          },
+          {
+            "codeModeExercice": "L",
+            "codeSecteurDActivite": "SA02",
+            "raisonSocialeSite": "CENTRE DE RADIOLOGIE FICTIF",
+            "numeroSiretSite": "",
+            "numeroFinessSite": "990000043",
+            "numeroFinessetablissementJuridique": "",
+            "identifiantTechniqueDeLaStructure": "F990000043"
+          },
+          {
+            "codeModeExercice": "S",
+            "codeSecteurDActivite": "SA01",
+            "raisonSocialeSite": "HOPITAL FICTIF DES COLLINES",
+            "numeroSiretSite": "",
+            "numeroFinessSite": "990000054",
+            "numeroFinessetablissementJuridique": "990000050",
+            "identifiantTechniqueDeLaStructure": "F990000054"
+          }
+        ]
+      }
+    ]
+  }
+}
